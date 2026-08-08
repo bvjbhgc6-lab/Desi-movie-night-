@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:version='2' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='utf-8'/>
+  <meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no' name='viewport'/>
+  <title><data:blog.pageTitle/></title>
+  <b:include data='blog' name='all-head-content'/>
+
+  <!-- Font Awesome Icons & Google Fonts -->
+  <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css' rel='stylesheet'/>
+  <link href='https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&amp;display=swap' rel='stylesheet'/>
+
+  <b:skin><![CDATA[
+    /* ------------------------------------------------------------------------
+       DESI MOVIE RESPONSIVE BLOGGER THEME (100% VALID BLOGGER XML)
+    ------------------------------------------------------------------------ */
+    :root {
+      --bg-dark: #0a0a0c;
+      --card-bg: #121318;
+      --primary-red: #ff0033;
+      --primary-green: #10b981;
+      --text-white: #ffffff;
+      --text-muted: #9ca3af;
+      --border-color: #27272a;
+      --accent-clock: #d8b4fe;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-white);
+      line-height: 1.5;
+      padding-bottom: 80px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .top-clock-bar {
+      background-color: #000000;
+      color: var(--accent-clock);
+      text-align: center;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      border-bottom: 1px solid #1f1f23;
+    }
+
+    .main-header {
+      background: #0d0d10;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1e1e24;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand-title {
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .brand-title span {
+      color: var(--primary-red);
+    }
+
+    .brand-tagline {
+      color: var(--primary-red);
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .marquee-container {
+      margin: 12px 14px;
+      border: 1.5px solid var(--primary-red);
+      border-radius: 10px;
+      padding: 8px 12px;
+      background: rgba(255, 0, 51, 0.05);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+
+    .marquee-text {
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 14px;
+      white-space: nowrap;
+      animation: marquee 12s linear infinite;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .section-title-box {
+      padding: 10px 14px 4px 14px;
+    }
+
+    .section-main-heading {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .section-header-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #141418;
+      border-left: 3px solid var(--primary-red);
+      border-radius: 4px;
+      padding: 6px 12px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 12px;
+      width: 100%;
+      border: 1px solid #23232a;
+      border-left: 3px solid var(--primary-red);
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      padding: 0 14px;
+    }
+
+    .video-item-card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #22232a;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .thumbnail-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 12;
+      background: #1a1a20;
+      overflow: hidden;
+      display: block;
+    }
+
+    .thumbnail-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .play-overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      background: rgba(0, 0, 0, 0.7);
+      border: 2px solid #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 18px;
+    }
+
+    .card-footer-info {
+      padding: 8px 10px 10px 10px;
+      background: #101115;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn-download-watch {
+      background: var(--primary-red);
+      color: #ffffff;
+      text-align: center;
+      padding: 8px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .video-detail-container {
+      padding: 14px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .player-frame-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 12;
+      background: #000;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #282830;
+      margin-bottom: 16px;
+      cursor: pointer;
+    }
+
+    .big-red-download-btn {
+      background: linear-gradient(135deg, #ff0033 0%, #dc2626 100%);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 14px;
+      border-radius: 25px;
+      font-size: 15px;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(255, 0, 51, 0.4);
+      margin-bottom: 12px;
+    }
+
+    .green-video-btn-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .green-video-btn {
+      background: #10b981;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 12px 18px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 3px 10px rgba(16, 185, 129, 0.3);
+    }
+  ]]></b:skin>
+</head>
+<body>
+
+  <!-- Live Clock Bar -->
+  <div class='top-clock-bar' id='live-clock'>
+    Realtime Date &amp; Time
+  </div>
+
+  <!-- Main Header -->
+  <header class='main-header'>
+    <div class='brand-logo'>
+      <a href='/'>
+        <div class='brand-title'>Desi <span>movie</span></div>
+        <div class='brand-tagline'><i class='fa-solid fa-fire'></i> TRENDING VIRAL MOVIES <i class='fa-solid fa-fire'></i></div>
+      </a>
+    </div>
+  </header>
+
+  <!-- Marquee Announcement -->
+  <div class='marquee-container'>
+    <div class='marquee-text'>
+      ১ পয়সা দিবেন না, ধন্যবাদ..!
+    </div>
+  </div>
+
+  <!-- Main Content Blogger Section -->
+  <main>
+    <b:section class='main-feed' id='main-feed' showaddelement='yes'>
+      <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='1'>
+        <b:includable id='main'>
+          <b:if cond='data:blog.pageType == &quot;index&quot; or data:view.isHomepage'>
+            
+            <div class='section-title-box'>
+              <h1 class='section-main-heading'>Trending videos</h1>
+              <div class='section-header-pill'>
+                <i class='fa-solid fa-fire' style='color: #ff0033;'></i> Trending Videos
+              </div>
+            </div>
+
+            <!-- Main Video Grid -->
+            <div class='video-grid'>
+              <b:loop values='data:posts' var='post'>
+                <div class='video-item-card'>
+                  <a class='thumbnail-box' expr:href='data:post.url'>
+                    <b:if cond='data:post.featuredImage'>
+                      <img expr:src='data:post.featuredImage' alt='Thumbnail'/>
+                    <b:else/>
+                      <img src='https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&amp;w=800' alt='Thumbnail'/>
+                    </b:if>
+                    <div class='play-overlay'><i class='fa-solid fa-play'></i></div>
+                  </a>
+                  <div class='card-footer-info'>
+                    <a class='btn-download-watch' expr:href='data:post.url'>
+                      <i class='fa-solid fa-play'></i> DOWNLOAD / WATCH
+                    </a>
+                  </div>
+                </div>
+              </b:loop>
+            </div>
+
+          </b:if>
+
+          <!-- Single Post Detail View with 3 Sequential Ad Redirects & Native Banner -->
+          <b:if cond='data:blog.pageType == &quot;item&quot; or data:view.isPost'>
+            <div class='video-detail-container'>
+              <!-- Social Bar Ad Banner -->
+              <div onclick='handleSocialBarClick()' style='background: linear-gradient(90deg, #4c1d95, #312e81); border: 1px solid #8b5cf6; border-radius: 12px; padding: 10px; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; color: #ffffff; cursor: pointer;'>
+                <div style='display: flex; align-items: center; gap: 8px;'>
+                  <span style='background: #7c3aed; padding: 6px; border-radius: 6px;'><i class='fa-solid fa-bullhorn'></i></span>
+                  <div>
+                    <div style='font-size: 11px; font-weight: 800; color: #fde047;'>⚡ Social Bar Ad Alert</div>
+                    <div style='font-size: 10px; opacity: 0.9;'>এখানে ক্লিক করে বিশেষ স্পন্সর লিংক দেখুন!</div>
+                  </div>
+                </div>
+                <span style='font-size: 9px; background: #8b5cf6; padding: 2px 8px; border-radius: 10px; font-weight: 800;'>Sponsor</span>
+              </div>
+
+              <div class='player-frame-wrapper' id='player-box' onclick='handleThumbnailPlayClick()'>
+                <b:if cond='data:post.featuredImage'>
+                  <img expr:src='data:post.featuredImage' id='cover-img' style='width:100%; height:100%; object-fit:cover;' alt='Video Cover'/>
+                <b:else/>
+                  <img src='https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&amp;w=800' id='cover-img' style='width:100%; height:100%; object-fit:cover;' alt='Video Cover'/>
+                </b:if>
+                <div class='play-overlay' style='width:60px; height:60px; font-size:24px;'>
+                  <i class='fa-solid fa-play'></i>
+                </div>
+              </div>
+
+              <!-- Main Red Download Button -->
+              <button class='big-red-download-btn' onclick='handleMediaClick()' type='button'>
+                <i class='fa-solid fa-cloud-arrow-down'></i> Download Video
+              </button>
+
+              <!-- 3 Green Video Buttons without sub-labels -->
+              <div class='green-video-btn-stack'>
+                <button class='green-video-btn' onclick='handleRealVideoClick(1)' type='button'><span><i class='fa-solid fa-circle-play'></i> Video 1</span></button>
+                <button class='green-video-btn' onclick='handleRealVideoClick(2)' type='button'><span><i class='fa-solid fa-circle-play'></i> Video 2</span></button>
+                <button class='green-video-btn' onclick='handleRealVideoClick(3)' type='button'><span><i class='fa-solid fa-circle-play'></i> Video 3</span></button>
+              </div>
+
+              <!-- Native Banner Ad Box -->
+              <div onclick='handleNativeBannerClick()' style='background: #13141f; border: 1px solid #f59e0b; border-radius: 14px; padding: 12px; margin-top: 16px; cursor: pointer;'>
+                <div style='display: flex; justify-content: space-between; font-size: 10px; color: #f59e0b; margin-bottom: 8px; font-weight: 800;'>
+                  <span style='background: rgba(245, 158, 11, 0.2); padding: 2px 8px; border-radius: 4px; border: 1px solid rgba(245, 158, 11, 0.3);'>🔥 Native Banner Ad (Sponsor)</span>
+                  <span style='color: #888888;'>Ad &#x2197;</span>
+                </div>
+                <div style='display: flex; gap: 10px; align-items: center;'>
+                  <img src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&amp;w=800' style='width: 70px; height: 70px; object-fit: cover; border-radius: 10px; flex-shrink: 0;' alt='Native Ad'/>
+                  <div>
+                    <h4 style='font-size: 12px; color: #ffffff; margin: 0 0 4px 0; font-weight: 800;'>🔥 Premium HD Player Sponsor (Native Banner)</h4>
+                    <p style='font-size: 11px; color: #cccccc; margin: 0; line-height: 1.3;'>এখানে ক্লিক করে স্পন্সর সাইটে ভিজিট করুন!</p>
+                    <span style='display: inline-block; margin-top: 6px; font-size: 10px; background: #f59e0b; color: #000000; font-weight: 800; padding: 2px 8px; border-radius: 10px;'>Visit Sponsor Link</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </b:if>
+
+        </b:includable>
+      </b:widget>
+    </b:section>
+  </main>
+
+  <!-- Script for Live Clock and Ad Redirect Logic -->
+  <script type='text/javascript'>
+    //<![CDATA[
+    var clickCounter = 0;
+    var ad1 = "https://www.google.com";
+    var ad2 = "https://www.bing.com";
+    var ad3 = "https://www.youtube.com";
+    var thumbnailPlayAd = "https://www.google.com";
+    var nativeBannerLink = "https://www.google.com";
+    var popunderAd = "https://www.google.com";
+    var socialBarAd = "https://www.youtube.com";
+
+    function updateClock() {
+      var now = new Date();
+      var clockEl = document.getElementById('live-clock');
+      if (clockEl) {
+        clockEl.innerText = now.toLocaleString('en-US');
+      }
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    function getAdUrlForClick(counter) {
+      if (counter === 0) return ad1;
+      if (counter === 1) return ad2;
+      return ad3;
+    }
+
+    function handleThumbnailPlayClick() {
+      if (clickCounter < 3) {
+        var targetAd = clickCounter === 0 ? thumbnailPlayAd : getAdUrlForClick(clickCounter);
+        clickCounter++;
+        window.open(targetAd, '_blank');
+        alert("📢 থাম্বনেল এড পেজ চালু হয়েছে (" + clickCounter + "/৩)। ভিডিও দেখতে আরও " + (3 - clickCounter) + " বার চাপুন!");
+      } else {
+        alert("▶️ আসল ভিডিও লোড হয়েছে!");
+      }
+    }
+
+    function handleRealVideoClick(btnNum) {
+      if (clickCounter < 3) {
+        var targetAd = getAdUrlForClick(clickCounter);
+        clickCounter++;
+        window.open(targetAd, '_blank');
+        alert("📢 এডের পেজ চালিত হয়েছে (" + clickCounter + "/৩)। ভিডিও দেখতে আরও " + (3 - clickCounter) + " বার চাপুন!");
+      } else {
+        alert("▶️ আসল ভিডিও লোড হয়েছে!");
+      }
+    }
+
+    function handleMediaClick() {
+      handleRealVideoClick(1);
+    }
+
+    function handleNativeBannerClick() {
+      window.open(nativeBannerLink, '_blank');
+    }
+
+    function handleSocialBarClick() {
+      window.open(socialBarAd, '_blank');
+    }
+    //]]>
+  </script>
+
+</body>
+</html>

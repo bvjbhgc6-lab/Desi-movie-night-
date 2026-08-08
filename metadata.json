@@ -1,0 +1,6 @@
+{
+  "name": "Desi movie",
+  "description": "Mobile-responsive Desi movie Blogger Theme simulator and complete XML Blogger code generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
